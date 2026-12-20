@@ -35,6 +35,7 @@ notes/
 # Paper/submission directories — never in git
 paper-vmcai-2027/
 v2-paper-vmcai-27/
+v3-paper-vmcai-27/
 
 # Internal project management files
 AGENT.md
@@ -67,3 +68,7 @@ paper-vmcai-2027/*.blg
 paper-vmcai-2027/*.log
 paper-vmcai-2027/*.out
 paper-vmcai-2027/*.synctex.gz
+
+# Build output and backend scratch output
+/dist/
+/internal/backend/tla/_apalache-out/
