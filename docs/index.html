@@ -580,6 +580,26 @@ go build -o spectre ./cmd/spectre
   </div>
 </section>
 
+<!-- ── Related projects ──────────────────────────────────────── -->
+<hr class="divider" />
+<section class="section" id="related">
+  <div class="section-label">Related projects</div>
+  <h2>Related projects</h2>
+  <p class="section-sub">Other work in the same area, released and planned.</p>
+  <div class="backend-grid">
+    <div class="backend-card">
+      <span class="badge badge-purple">early version</span>
+      <h3><a href="https://akkeshavan.github.io/SpectreTLC/">SpectreTLC</a></h3>
+      <p>An explicit-state model checker for TLA+, written in Rust. It aims to give the same answers as the Java model checker TLC in less time. Very early, with known gaps. <a href="https://github.com/akkeshavan/SpectreTLC">Source on GitHub</a>.</p>
+    </div>
+    <div class="backend-card">
+      <span class="badge badge-blue">coming soon</span>
+      <h3>Spectre Flow</h3>
+      <p>A planned whole-program analyser that builds a queryable model of how a large codebase can run and where its values can flow, without running it. It answers engineering questions: what can execute from this entry point, where can this value come from, what does this change affect, and what is only a possibility. Each answer comes with its evidence and what could not be established. Go first, then TypeScript and Rust. It is a specification today, and nothing has been released yet.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ── CTA ───────────────────────────────────────────────────── -->
 <div class="cta-band">
   <h2>Documentation</h2>
@@ -598,6 +618,7 @@ go build -o spectre ./cmd/spectre
     <a href="spectre-book.pdf">Book (PDF)</a>
     <a href="https://github.com/BoundlessProducts/spectre/blob/main/docs/spec.md">Language Spec</a>
     <a href="https://github.com/BoundlessProducts/spectre/blob/main/docs/language_definition.md">Grammar (EBNF)</a>
+    <a href="https://akkeshavan.github.io/SpectreTLC/">SpectreTLC</a>
   </div>
 </footer>
 
