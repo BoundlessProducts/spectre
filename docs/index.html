@@ -414,12 +414,14 @@
           <h4>Download the binary</h4>
           <p>Get the latest release for your chip from the <a href="https://github.com/BoundlessProducts/spectre/releases/latest">Releases page</a>.</p>
           <pre class="shell"><span class="comment"># Apple Silicon (M1/M2/M3)</span>
-<span class="cmd">curl -LO https://github.com/BoundlessProducts/spectre/releases/latest/download/spectre_darwin_arm64.tar.gz
-tar xf spectre_darwin_arm64.tar.gz</span>
+<span class="cmd">VERSION=$(curl -s https://api.github.com/repos/BoundlessProducts/spectre/releases/latest | grep '"tag_name"' | sed 's/.*"v\([^"]*\)".*/\1/')
+curl -LO "https://github.com/BoundlessProducts/spectre/releases/latest/download/spectre_${VERSION}_darwin_arm64.tar.gz"
+tar xf "spectre_${VERSION}_darwin_arm64.tar.gz"</span>
 
 <span class="comment"># Intel Mac</span>
-<span class="cmd">curl -LO https://github.com/BoundlessProducts/spectre/releases/latest/download/spectre_darwin_amd64.tar.gz
-tar xf spectre_darwin_amd64.tar.gz</span></pre>
+<span class="cmd">VERSION=$(curl -s https://api.github.com/repos/BoundlessProducts/spectre/releases/latest | grep '"tag_name"' | sed 's/.*"v\([^"]*\)".*/\1/')
+curl -LO "https://github.com/BoundlessProducts/spectre/releases/latest/download/spectre_${VERSION}_darwin_amd64.tar.gz"
+tar xf "spectre_${VERSION}_darwin_amd64.tar.gz"</span></pre>
         </div>
       </div>
       <div class="step">
@@ -454,9 +456,10 @@ spectre --help</span></pre>
         <div class="step-num">1</div>
         <div class="step-body">
           <h4>Download the binary</h4>
-          <pre class="shell"><span class="cmd">curl -LO https://github.com/BoundlessProducts/spectre/releases/latest/download/spectre_linux_amd64.tar.gz
-tar xf spectre_linux_amd64.tar.gz</span>
-<span class="comment"># ARM64 (Graviton, Pi): use spectre_linux_arm64.tar.gz</span></pre>
+          <pre class="shell"><span class="cmd">VERSION=$(curl -s https://api.github.com/repos/BoundlessProducts/spectre/releases/latest | grep '"tag_name"' | sed 's/.*"v\([^"]*\)".*/\1/')
+curl -LO "https://github.com/BoundlessProducts/spectre/releases/latest/download/spectre_${VERSION}_linux_amd64.tar.gz"
+tar xf "spectre_${VERSION}_linux_amd64.tar.gz"</span>
+<span class="comment"># ARM64 (Graviton, Pi): replace linux_amd64 with linux_arm64 above</span></pre>
         </div>
       </div>
       <div class="step">
@@ -485,7 +488,7 @@ spectre --help</span></pre>
         <div class="step-num">1</div>
         <div class="step-body">
           <h4>Download the binary</h4>
-          <p>Download <code>spectre_windows_amd64.zip</code> from the <a href="https://github.com/BoundlessProducts/spectre/releases/latest">Releases page</a>, extract it, and add the folder to your <code>PATH</code>.</p>
+          <p>Download <code>spectre_&lt;version&gt;_windows_amd64.zip</code> from the <a href="https://github.com/BoundlessProducts/spectre/releases/latest">Releases page</a>, extract it, and add the folder to your <code>PATH</code>.</p>
         </div>
       </div>
       <div class="step">
